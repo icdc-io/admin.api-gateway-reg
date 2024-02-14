@@ -1,0 +1,21 @@
+{
+  "backend": "http://subscription:3000",
+  "endpoints": [
+  {
+    "methods": [ "GET" ],
+    "endpoint": "v1/subscriptions"
+  },
+  {
+    "methods": [ "GET" ],
+    "endpoint": "v1/subscriptions/{service_name}"
+  },
+  {
+    "methods": [ "GET" ],
+    "endpoint": "v1/subscriptions/{service_name}/overview"
+  },
+  {
+    "methods": [ "GET", "PUT" ],
+    "endpoint": "v1/subscriptions/{service_name}/status"
+  }
+  ]
+}
